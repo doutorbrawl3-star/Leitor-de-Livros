@@ -1,7 +1,7 @@
 # Leitor de Livros
 
-Aplicativo que lê livros em PDF em voz alta, com voz humana, destacando a
-frase que está sendo falada.
+Aplicativo que lê livros em PDF em voz alta, com voz boa de verdade,
+destacando a frase que está sendo falada.
 
 ## Como usar
 
@@ -13,46 +13,43 @@ frase que está sendo falada.
 Os livros ficam guardados no navegador de quem usa, junto com o ponto
 onde a leitura parou.
 
-## Publicar o link (com a Francisca abrindo no Chrome)
+## Voz no Chrome (link do GitHub Pages)
 
-A voz da Francisca (e do Antonio e da Thalita) é do serviço de leitura
-da Microsoft, que só aceita conexão se apresentando como navegador Edge.
-O Chrome não deixa a página trocar isso, então **só com arquivo parado
-(GitHub Pages) a Francisca não abre no Chrome** — lá quem lê no Chrome
-são outras vozes humanas de verdade, femininas e masculina (Marina,
-Júlia e Rafael, dá pra escolher em **Voz**), e no navegador Edge lê a
-Francisca.
+No Chrome quem lê são **10 vozes boas** (5 femininas e 5 masculinas,
+pronúncia brasileira) que rodam dentro do próprio navegador. Na
+primeira vez a voz baixa uma vez só (uns 96 MB, com porcentagem na
+tela) e fica guardada no navegador; depois começa na hora, sem
+depender de servidor de ninguém. Em **Voz** dá pra ouvir cada uma e
+escolher a melhor. Não tem voz de máquina e não tem voz que só abre em
+outro navegador aparecendo na lista.
 
-Pra Francisca abrir em qualquer navegador, o link precisa do relayzinho
-que já vai nesta pasta (`api/tts.mjs`). Com ele abrem **18 vozes humanas**
-pra escolher (8 femininas e 10 masculinas; as recomendadas são as
-brasileiras Francisca, Thalita e Antonio). Publicando na **Vercel** (grátis):
+## Publicar com as 15 vozes da Microsoft no Chrome (opcional)
+
+As 15 vozes neurais da Microsoft (Francisca, Antonio, Thalita e outras)
+só aceitam conexão se apresentando como navegador Edge, então no link
+parado do GitHub Pages elas não abrem no Chrome — lá quem lê são as 10
+vozes boas acima, e no navegador Edge leem as 15. Pra as 15 abrirem em
+qualquer navegador, o link precisa do relayzinho que já vai nesta
+pasta (`api/tts.mjs`). Publicando na **Vercel** (grátis):
 
 1. Suba todos os arquivos desta pasta pra raiz de um repositório no GitHub.
 2. Entre em vercel.com com a conta do GitHub → **Add New → Project** →
    importe esse repositório → **Deploy** (não precisa mudar nada).
-3. O link que a Vercel mostrar é o link do leitor, com as 18 vozes
-   humanas funcionando no Chrome, no Edge e no celular.
+3. O link que a Vercel mostrar é o link do leitor, com as 15 vozes
+   funcionando no Chrome, no Edge e no celular.
 
 Na **Netlify** também funciona: importe o mesmo repositório e publique
 (o `netlify.toml` desta pasta já deixa tudo certo). Na **Cloudflare
 Pages** também: importe o repositório e publique (a pasta `functions/`
 desta exportação já deixa o relay pronto).
 
-No **GitHub Pages** continua funcionando igual, só que no Chrome as
-vozes são Marina, Júlia e Rafael (o app mostra isso na tela, sem
-prometer Francisca):
-**Settings → Pages → Source: Deploy from a branch → main / (root)**.
+No **GitHub Pages** continua funcionando com as 10 vozes boas no
+Chrome: **Settings → Pages → Source: Deploy from a branch → main /
+(root)**.
 
-## Voz
+## Leitura
 
-A voz padrão já é humana e lê com calma, com respiro entre as frases
-(precisa de internet). Em **Voz** dá pra ouvir e escolher entre voz
-feminina e masculina. Sem internet, cai pra voz do aparelho e volta pra
-humana sozinha quando a conexão volta. Se o aparelho não tiver voz em
-português instalada:
-
-- **Android:** Configurações → Acessibilidade → Saída de texto para voz →
-  instalar português.
-- **iPhone:** Ajustes → Acessibilidade → Conteúdo Falado → Vozes → Português.
-- **Windows:** Configurações → Hora e idioma → Fala → adicionar português.
+A voz lê com calma, com respiro entre as frases, e a velocidade
+escolhida já nasce na síntese (sem esticar o áudio). Se a internet
+cair no meio, a leitura pausa e avisa — nunca troca pra voz robótica
+sem você pedir.
