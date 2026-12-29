@@ -24,16 +24,20 @@ Júlia e Rafael, dá pra escolher em **Voz**), e no navegador Edge lê a
 Francisca.
 
 Pra Francisca abrir em qualquer navegador, o link precisa do relayzinho
-que já vai nesta pasta (`api/tts.mjs`). Publicando na **Vercel** (grátis):
+que já vai nesta pasta (`api/tts.mjs`). Com ele abrem **18 vozes humanas**
+pra escolher (8 femininas e 10 masculinas; as recomendadas são as
+brasileiras Francisca, Thalita e Antonio). Publicando na **Vercel** (grátis):
 
 1. Suba todos os arquivos desta pasta pra raiz de um repositório no GitHub.
 2. Entre em vercel.com com a conta do GitHub → **Add New → Project** →
    importe esse repositório → **Deploy** (não precisa mudar nada).
-3. O link que a Vercel mostrar é o link do leitor, com Francisca,
-   Antonio e Thalita funcionando no Chrome, no Edge e no celular.
+3. O link que a Vercel mostrar é o link do leitor, com as 18 vozes
+   humanas funcionando no Chrome, no Edge e no celular.
 
 Na **Netlify** também funciona: importe o mesmo repositório e publique
-(o `netlify.toml` desta pasta já deixa tudo certo).
+(o `netlify.toml` desta pasta já deixa tudo certo). Na **Cloudflare
+Pages** também: importe o repositório e publique (a pasta `functions/`
+desta exportação já deixa o relay pronto).
 
 No **GitHub Pages** continua funcionando igual, só que no Chrome as
 vozes são Marina, Júlia e Rafael (o app mostra isso na tela, sem
