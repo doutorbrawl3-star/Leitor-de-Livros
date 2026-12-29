@@ -24,9 +24,11 @@ servidor nenhum), junto com o ponto onde a leitura parou.
 
 ## Dica pra voz ficar bem humana
 
-A qualidade da voz depende do aparelho. O app já escolhe a mais natural
-disponível (vozes da nuvem do Google/Microsoft soam como gente de verdade).
-Se não tiver voz em português instalada:
+A voz padrão já é humana (precisa de internet): no navegador **Edge** quem
+lê é a Francisca (dá pra trocar pro Antonio ou pra Thalita em **Voz**); nos
+outros navegadores, como o Chrome, lê outra voz humana, a reserva — o app
+avisa na tela quando isso acontece. Sem internet, ele cai pra voz do
+aparelho. Se o aparelho não tiver voz em português instalada:
 
 - **Android:** Configurações → Acessibilidade → Saída de texto para voz →
   instalar português.
