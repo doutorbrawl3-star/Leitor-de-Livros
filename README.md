@@ -49,7 +49,12 @@ Chrome: **Settings → Pages → Source: Deploy from a branch → main /
 
 ## Leitura
 
-A voz lê com calma, com respiro entre as frases, e a velocidade
-escolhida já nasce na síntese (sem esticar o áudio). Se a internet
-cair no meio, a leitura pausa e avisa — nunca troca pra voz robótica
-sem você pedir.
+A voz lê com calma, em ritmo de livro: respiro depois de cada frase,
+pausa maior no fim do parágrafo, da página e do capítulo, conversa
+mais viva entre falas, e a entonação da pergunta e do diálogo do
+jeito que o autor escreveu. Abreviação, número, dinheiro, data, hora
+e medida saem por extenso ("Sr." é "senhor", "R$ 1.500,50" é "mil e
+quinhentos reais e cinquenta centavos") — só muda o jeito de falar, o
+texto na tela continua o do livro. A velocidade escolhida já nasce na
+síntese (sem esticar o áudio). Se a internet cair no meio, a leitura
+pausa e avisa — nunca troca pra voz robótica sem você pedir.
