@@ -18,8 +18,10 @@ onde a leitura parou.
 A voz da Francisca (e do Antonio e da Thalita) é do serviço de leitura
 da Microsoft, que só aceita conexão se apresentando como navegador Edge.
 O Chrome não deixa a página trocar isso, então **só com arquivo parado
-(GitHub Pages) a Francisca não abre no Chrome** — lá quem lê no Chrome é
-outra voz humana, bem natural, e no navegador Edge lê a Francisca.
+(GitHub Pages) a Francisca não abre no Chrome** — lá quem lê no Chrome
+são outras vozes humanas de verdade, femininas e masculina (Marina,
+Júlia e Rafael, dá pra escolher em **Voz**), e no navegador Edge lê a
+Francisca.
 
 Pra Francisca abrir em qualquer navegador, o link precisa do relayzinho
 que já vai nesta pasta (`api/tts.mjs`). Publicando na **Vercel** (grátis):
@@ -33,14 +35,16 @@ que já vai nesta pasta (`api/tts.mjs`). Publicando na **Vercel** (grátis):
 Na **Netlify** também funciona: importe o mesmo repositório e publique
 (o `netlify.toml` desta pasta já deixa tudo certo).
 
-No **GitHub Pages** continua funcionando igual, só que no Chrome a voz é
-a humana reserva (o app mostra isso na tela, sem prometer Francisca):
+No **GitHub Pages** continua funcionando igual, só que no Chrome as
+vozes são Marina, Júlia e Rafael (o app mostra isso na tela, sem
+prometer Francisca):
 **Settings → Pages → Source: Deploy from a branch → main / (root)**.
 
 ## Voz
 
 A voz padrão já é humana e lê com calma, com respiro entre as frases
-(precisa de internet). Sem internet, cai pra voz do aparelho e volta pra
+(precisa de internet). Em **Voz** dá pra ouvir e escolher entre voz
+feminina e masculina. Sem internet, cai pra voz do aparelho e volta pra
 humana sozinha quando a conexão volta. Se o aparelho não tiver voz em
 português instalada:
 
