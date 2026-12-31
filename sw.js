@@ -1,9 +1,9 @@
 
 // Leitor de Livros — guardado no aparelho. Gerado por
 // export/build-export.ts; não edite à mão.
-const APP_CACHE = "leitor-app-main901jqkr0js";
+const APP_CACHE = "leitor-app-mainvh70khcqjs";
 const RUNTIME_CACHE = "leitor-runtime-v1";
-const PRECACHE = ["./","./index.html","./main-901jqkr0.js","./main-reb54ppq.css"];
+const PRECACHE = ["./","./index.html","./main-vh70khcq.js","./main-reb54ppq.css"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
