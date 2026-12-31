@@ -1,9 +1,9 @@
 
 // Leitor de Livros — guardado no aparelho. Gerado por
 // export/build-export.ts; não edite à mão.
-const APP_CACHE = "leitor-app-mainvh70khcqjs";
-const RUNTIME_CACHE = "leitor-runtime-v1";
-const PRECACHE = ["./","./index.html","./main-vh70khcq.js","./main-reb54ppq.css"];
+const APP_CACHE = "leitor-app-maincnvcjsgxjs";
+const RUNTIME_CACHE = "leitor-runtime-v2";
+const PRECACHE = ["./","./index.html","./main-cnvcjsgx.js","./main-reb54ppq.css"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
@@ -16,7 +16,13 @@ self.addEventListener("activate", (event) => {
     caches.keys().then((names) =>
       Promise.all(
         names
-          .filter((name) => name.startsWith("leitor-app-") && name !== APP_CACHE)
+          .filter(
+            (name) =>
+              (name.startsWith("leitor-app-") && name !== APP_CACHE) ||
+              // Runtime antigo guardava o modelo em dobro (~96 MB):
+              // apaga pra liberar o disco da voz guardada de verdade.
+              (name.startsWith("leitor-runtime-") && name !== RUNTIME_CACHE),
+          )
           .map((name) => caches.delete(name)),
       ),
     ).then(() => self.clients.claim()),
@@ -35,10 +41,10 @@ function withIsolation(response) {
   });
 }
 
+// Só o motor da voz e as fontes. O modelo (Hugging Face) fica no
+// cache do app, uma cópia só — ver o comentário no topo do gerador.
 const RUNTIME_HOSTS = new Set([
   "cdn.jsdelivr.net",
-  "huggingface.co",
-  "cdn-lfs.huggingface.co",
   "fonts.googleapis.com",
   "fonts.gstatic.com",
 ]);
@@ -69,11 +75,11 @@ self.addEventListener("fetch", (event) => {
     return;
   }
   const sameOrigin = url.origin === self.location.origin;
-  if (!sameOrigin && !RUNTIME_HOSTS.has(url.hostname) && !url.hostname.endsWith(".hf.co")) {
+  if (!sameOrigin && !RUNTIME_HOSTS.has(url.hostname)) {
     return;
   }
-  // Arquivo com hash, motor da voz e modelo: guardado primeiro,
-  // rede só na primeira vez.
+  // Arquivo com hash e motor da voz: guardado primeiro, rede só na
+  // primeira vez. (O modelo quem guarda é o app, uma cópia só.)
   event.respondWith(
     caches.open(sameOrigin ? APP_CACHE : RUNTIME_CACHE).then(async (cache) => {
       const saved = await cache.match(request, { ignoreSearch: false });
